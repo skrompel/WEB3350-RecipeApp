@@ -1,0 +1,50 @@
+.recipes {
+  max-width: 60rem;
+  width: 90%;
+  margin: 2rem auto;
+  animation: fadeIn 1s ease-out;
+}
+
+.recipes ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.loading,
+.error,
+.empty {
+  text-align: center;
+  max-width: 40rem;
+  width: 90%;
+  margin: 2rem auto;
+}
+
+.loading p {
+  color: #667eea;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.error p {
+  color: #e74c3c;
+  font-size: 1.1rem;
+}
+
+.empty p {
+  color: #777;
+  font-size: 1.1rem;
+  padding: 2rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
